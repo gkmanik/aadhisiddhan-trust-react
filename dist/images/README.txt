@@ -1,0 +1,1 @@
+Website images are served locally from this folder. Home and About photos and hero backgrounds use photographs in images/gallery. Images added to gallery are also discovered automatically for the Gallery page during development and production builds. Logos and the favicon are stored directly in images.

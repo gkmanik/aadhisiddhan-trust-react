@@ -1,0 +1,11 @@
+import React from "react";
+import { Heart, Target, Eye, HandHeart } from "lucide-react";
+import { Link } from "react-router-dom";
+
+export default function About() {
+    return <>
+        <section className="page-hero"><div className="container"><p className="eyebrow light">{"WHO WE ARE"}</p><h1>{"About"} <em>{"our trust."}</em></h1><p>{"Rooted in compassion. Driven by the belief that every life deserves opportunity."}</p></div></section>
+        <section className="section"><div className="container two-col about-page-grid"><div className="section-copy"><p className="eyebrow">{"OUR STORY"}</p><h2>{"Compassion in action."}<br /><span>{"Hope in every heart."}</span></h2><p>{"Aadhisiddhan Annaprasatha Trust was founded in 2023 with a commitment to support children and communities facing challenging circumstances."}</p><p>{"We believe that care, education, nourishment and a safe environment can help create meaningful opportunities. Our work is guided by respect, empathy and a shared responsibility to make a positive difference."}</p><Link to="/contact" className="btn btn-red">{"Connect with us"}</Link></div><div className="about-photo-wrap"><img src={`${import.meta.env.BASE_URL}images/gallery/service2.jpg`} alt="A volunteer providing support to community members" /><div className="about-photo-note"><Heart /><b>{"Every child matters."}</b></div></div></div></section>
+        <section className="section values-section"><div className="container"><div className="section-heading centered"><p className="eyebrow">{"WHAT GUIDES US"}</p><h2>{"Our purpose & values"}</h2></div><div className="value-grid"><article><span><Target /></span><h3>{"Our Mission"}</h3><p>{"To support children through access to education, care and opportunities that encourage a brighter future."}</p></article><article><span><Eye /></span><h3>{"Our Vision"}</h3><p>{"A caring and inclusive community where every child is respected and has the opportunity to thrive."}</p></article><article><span><HandHeart /></span><h3>{"Our Values"}</h3><p>{"Compassion, dignity, responsibility, inclusion and meaningful community participation."}</p></article></div></div></section>
+    </>;
+}

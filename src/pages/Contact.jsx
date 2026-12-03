@@ -1,0 +1,16 @@
+import React from "react";
+import { MapPin, Phone, Mail, Clock, Send } from "lucide-react";
+
+export default function Contact() {
+ return <><section className="page-hero contact-hero"><div className="container"><p className="eyebrow light">{"LET'S CONNECT"}</p><h1>{"We'd love to"}<br/><em>{"hear from you."}</em></h1><p>{"Have a question, want to volunteer or learn more about our work? Reach out."}</p></div></section>
+ <section className="section"><div className="container contact-layout"><div className="contact-info"><p className="eyebrow">{"CONTACT DETAILS"}</p><h2>{"Let's start"}<br/><span>{"a conversation."}</span></h2><p className="contact-intro">{"Your interest and encouragement matter. Get in touch with the trust using the details below."}</p>
+  <div className="contact-item"><span><MapPin/></span><div><b>{"Visit us"}</b><p>{"3/389, Vasantha Nagar, Gandhipuram, Sendamangalam, Namakkal District, Tamil Nadu."}</p></div></div>
+  <div className="contact-item"><span><Phone/></span><div><b>{"Call us"}</b><p><a href="tel:+919962166603">+91 99621 66603</a></p></div></div>
+  <div className="contact-item"><span><Mail/></span><div><b>{"Email us"}</b><p><a href="mailto:aadhisiddhanannaprasathatrust@gmail.com">aadhisiddhanannaprasathatrust@gmail.com</a></p></div></div>
+  <div className="contact-item"><span><Clock/></span><div><b>{"Get in touch"}</b><p>{"Contact us to arrange a visit or conversation."}</p></div></div>
+ </div><form className="contact-form" action="https://formsubmit.co/aadhisiddhanannaprasathatrust@gmail.com" method="POST">
+  <input type="hidden" name="_subject" value="New website enquiry - Aadhisiddhan Annaprasatha Trust"/>
+  <input type="hidden" name="_template" value="table"/><p className="eyebrow">{"SEND A MESSAGE"}</p><h3>{"How can we help?"}</h3><div className="form-row"><label>{"Your name"}<input name="name" autoComplete="name" required maxLength={120} placeholder={"Enter your name"}/></label><label>{"Email address"}<input name="email" autoComplete="email" required type="email" maxLength={254} placeholder="you@example.com"/></label></div><label>{"Phone number"}<input name="phone" autoComplete="tel" type="tel" maxLength={40} placeholder={"Your contact number"}/></label><label>{"Subject"}<input name="subject" required maxLength={200} placeholder={"What would you like to discuss?"}/></label><label>{"Your message"}<textarea name="message" required maxLength={5000} rows="5" placeholder={"Write your message here..."}/></label><button className="btn btn-red" type="submit">{"Send message"} <Send size={16}/></button><p className="form-note">Messages are sent through FormSubmit. You may be asked to complete a security check.</p></form></div>
+ <div className="container map-placeholder"><MapPin/><div><b>{"Find Aadhisiddhan Annaprasatha Trust"}</b><p>{"Sendamangalam, Namakkal District, Tamil Nadu, India"}</p></div><a href="https://www.google.com/maps/search/?api=1&query=Sendamangalam%2C+Namakkal%2C+Tamil+Nadu" target="_blank" rel="noreferrer">{"Open map ↗"}</a></div>
+ </section></>;
+}
